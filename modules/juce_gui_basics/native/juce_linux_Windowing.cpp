@@ -1433,6 +1433,11 @@ public:
                     keyCode &= 0xff;
                     break;
 
+                case XK_ISO_Left_Tab:
+                    keyPressed = true;
+                    keyCode = XK_Tab & 0xff;
+                    break;
+
                 default:
                     if (sym >= XK_F1 && sym <= XK_F16)
                     {
